@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CDI 1</title>
+</head>
+<style>
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;600&family=Inter:wght@300;400;600&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0f1720;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+/* HEADER (CASE FILE STYLE - CENTERED) */
+header {
+    margin: 20px;
+    padding: 25px;
+    background: #111827;
+    border-left: 6px solid #facc15;
+    border-radius: 10px;
+    text-align: center;
+}
+
+header h1 {
+    color: #facc15;
+    letter-spacing: 3px;
+    font-size: 28px;
+}
+
+header p {
+    font-style: italic;
+    color: #9ca3af;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+nav {
+    margin: 0 20px;
+    padding: 12px;
+    background: #111827;
+    border-radius: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #9ca3af;
+    text-decoration: none;
+    margin: 0 8px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background: #facc15;
+    color: #111827;
+}
+
+/* SECTION = CASE FILE */
+section {
+    margin: 20px;
+    padding: 20px;
+    background: #111827;
+    border-left: 5px solid #22c55e;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+
+    /* FADE-IN */
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.6s ease forwards;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+
+/* ANIMATION DELAYS */
+section:nth-of-type(2) { animation-delay: 0.2s; }
+section:nth-of-type(3) { animation-delay: 0.4s; }
+section:nth-of-type(4) { animation-delay: 0.6s; }
+
+/* HEADINGS */
+h2, h3, h4 {
+    color: #facc15;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+p {
+    margin-bottom: 10px;
+}
+
+/* LISTS */
+ul, ol {
+    margin-left: 25px;
+    margin-bottom: 10px;
+}
+
+/* EVIDENCE HIGHLIGHT */
+b {
+    color: #22c55e;
+}
+
+/* TABLE (REPORT STYLE) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+th {
+    background: #facc15;
+    color: #111827;
+    padding: 10px;
+}
+
+td {
+    border: 1px solid #374151;
+    padding: 10px;
+}
+
+/* IMPORTANT TERMS */
+i {
+    color: #60a5fa;
+}
+
+/* WARNING BOX */
+.warning {
+    background: #7f1d1d;
+    padding: 10px;
+    border-left: 5px solid red;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* INFO BOX */
+.info {
+    background: #1e3a8a;
+    padding: 10px;
+    border-left: 5px solid #3b82f6;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* FADE-IN KEYFRAMES */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SCROLL */
+html {
+    scroll-behavior: smooth;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 6px 0;
+    }
+}
+
+
+</style>
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>CDI 1</h1>
+<p><i>Fundamentals of Criminal Detection and Investigation</i></p>
+<img src="c1.jpg" width="500" height="300" alt="CDI1">
+</header>
+ 
+ <!-- NAVIGATION -->
+<nav>
+<a href="#overview">Overview</a> |
+<a href="#lesson1">Lesson 1</a> |
+<a href="#lesson2">Lesson 2</a> |
+<a href="#lesson3">Lesson 3</a> |
+<a href="#lesson4">Lesson 4</a> |
+<a href="#lesson5">Lesson 5</a> |
+<a href="#references">References</a> |
+<hr>
+<a href="#contact">Contacts</a>
+</nav>
+
+<!-- ABOUT SECTION -->
+<section id="overview">
+<h2>CDI 1</h2>
+<p>
+CDI 1 stands for <b>Criminal Detection and Investigation</b>. It introduces the fundamental principles of criminal investigation, investigative procedures, and the tools used by investigators such as <i>information gathering, interview, interrogation, and instrumentation</i>.
+</p>
+</section>
+
+<!-- TOPICS -->
+<section id="lesson1">
+<img src="c2.jpg" width="500" height="300" alt="CDI1">
+<h3>LESSON 1: Introduction to Criminal investigation</h3>
+<p><b>Investigation</b> - this refers to the process of carrying out a detailed examination or inquiry usually in official manner, to discover something or somebody. The term came from the Latin word investigare (vestigiare in some books) which means “to track or to look into for traces”. Fundamentally, it may have been derived from Vestipium, another Latin word which means footprint (Encarta Reference Library, 2009).</p>
+<p><b>Criminal Investigation</b> came from the Latin term <i>investigat</i>, which means <i>“to inquire or to discover”</i> during the 5th century. It is a logical process of collection and analysis of facts about persons, things and places relative to a crime. It includes:</p>
+<ul>
+<li>(a) Identification of the guilty party – offendor, peperator</li>
+<li>(b) The location of the whereabouts of the guilty party, and</li>
+<li>(c) Providing admissible evidence to establish the guilt of the parties involved in the crime.</li>
+</ul>
+
+<p><b>Criminal Investigation is an ART</b> - because it is governed by rigid rules or fixed legal procedures but most often based on intuition (logic and tested knowledge, immediate learning/consciousness) and sometimes by chance.</p>
+
+<p><b>Criminal Investigation is a SCIENCE</b> because it involves the application of knowledge of forensic sciences in the process of identifying, locating, collecting, processing, and/or evaluating physical evidences (Manwong, 2004).</p>
+
+<p><b>Criminal Investigation is a PROCESS</b>: it involves systematic process of identifying, collecting, preserving, and evaluating data or raw facts to produce valuable information for bringing a criminal offender to justice.</p>
+
+<h4>A. KINDS OF CRIMINAL INVESTIGATION</h4>
+<ol>
+<li>Investigation while the suspect is under arrest and detention;</li>
+<li>Investigation while the suspect is “at large”. It means that the suspect is not under arrest or detention, as distinguished from fugitive from justice.</li>
+</ol>
+
+<h4>B. THE FOUR PHASES OF CRIMINAL INVESTIGATION</h4>
+<ol>
+<li>The identification of criminal.</li>
+<li>The criminal is traced, located and arrested.</li>
+<li>The facts or evidence to prove the guilt of the accused is gathered.</li>
+<li>The pieces of evidence are presented in court.</li>
+</ol>
+
+<h4>C. GOALS OF CRIMINAL INVESTIGATION</h4>
+<ol>
+<li>To determine whether a crime has been committed;</li>
+<li>To legally obtain information or evidence;</li>
+<li>To identify persons involved in the crime;</li>
+<li>To arrest suspects;</li>
+<li>To recover stolen properties;</li>
+<li>To present the best possible case to the prosecutor.</li>
+</ol>
+
+<h4>D. COMPONENTS OF CRIMINAL INVESTIGATION</h4>
+<ol>
+<li>Pattern- refers to a series of similarities that may link particular cases or indicate that the same person is committing a series of crimes.</li>
+<li>Leads-these are clues or pieces of information that aid in the progress of an investigation.</li>
+<li>Tips-specifically refer to leads provided by the citizens that aid in the progress of an investigation.</li>
+<li>Theories-beliefs regarding the based on the evidence, patterns, leads, tips and other information developed and uncover in the case.</li>
+</ol>
+
+<h4>E. TRICHOTOMY OF CRIMINAL INVESTIGATION</h4>
+<ol>
+<li>Training- being a critical factor in developing good and competent investigator, is the key to freedom from bondage of ignorance.</li>
+<li>Tools-to establish facts and develop evidence, a criminal investigator must use these tools-information, interview/interrogation, and instrumentation.</li>
+<li>Technique-Essence of tactical strategy in investigation.</li>
+</ol>
+
+<h4>F. ROLES OF AN INVESTIGATOR</h4>
+<ol>
+<li>Determine whether a crime has been committed</li>
+<li>Identify the victim/s and the offender</li>
+<li>Locate and apprehend the accused</li>
+<li>Present evidence of guilt for the suspect/s</li>
+<li>Assist in case follow-up</li>
+</ol>
+
+<h4>G. IMPORTANCE OF CRIMINAL INVESTIGATION</h4>
+<ol>
+<li>The problem on crimes and criminals should be carefully studied and provided with solutions.</li>
+<li>It helps the five pillars of the Criminal Justice system in recognizing and identifying criminal and provides clues or information in promoting social justice.</li>
+<li>An aid in enforcing the laws and the protection of lives and properties.</li>
+</ol>
+
+<h4>H. THE CRIMINAL INVESTIGATOR</h4>
+<p>The criminal investigator is the superstar in the process of investigation. He must be capable of observation and a rational thinker. Many times, a police investigator is being tested with his discretion (wise use of one’s own judgment). He should therefore possess various the following:</p>
+
+<h5>SOME QUALIFICATIONS OF AN INVESTIGATOR</h5>
+<ol>
+<li><b>Perseverance</b> - refers to the steadfastness, persistence and resolution to bring the desired conclusion in spite of obstacles connected with criminal investigation.</li>
+<li><b>Endurance</b> -This is the ability to last physically and mentally hence; he must have the extraordinary physical and mental energy, enduring sleepless nights and tiresome days.</li>
+<li><b>Incorruptible Honesty and Integrity</b>- In the practice of this art, there is the ever temptation of money, women and drinks where these are present in every corner playing tricks of temptations.</li>
+<li><b>The Intelligence and Wisdom of Solomon</b>-This is very important in order that the investigator could easily decipher falsehood from truth and separate the gain from the chaff.</li>
+<li><b>Acting Ability</b>-It is the ability to go down to the level of the minor, the prostitute or the slum dwellers, or the level of the other professionals or the members of the elite.</li>
+<li><b>Mastery of the Oral and Written Communication</b>- in order that the investigator will not suffer setback in getting the accurate facts especially in the preparation of reports and or transmittal of information.</li>
+<li><b>The Keen Power of Observation and Description</b>-These are very important in crime scene investigation and in interview and interrogation.</li>
+<li><b>Courage</b>-It is the moral fortitude to tell the truth no matter who will be hurt.</li>
+<li><b>Working Knowledge</b>- of Criminal Law, Evidence, Criminal Procedure, and Penal Special Laws.</li>
+<li><b>The power to “read between the lines”</b>. This is the ability of the investigator to interpret the words or phrases encountered in the process of investigation in their deeper meaning in order to arrive with concrete meaning of a certain statement.</li>
+<li><b>Working knowledge of martial arts and firearms proficiency</b>- The investigator will find himself in many occasions that he will be alone in confronting, arresting, bringing to headquarters and interrogating the suspect.</li>
+</ol>
+
+<h4>J. DESIRABLE TRAITS OF THE INVESTIGATOR</h4>
+<ol>
+<li><b>Superior reasoning ability</b>- The ability to analyze logically a multitude of facts and determine how they interrelate is basic to the investigative process.</li>
+<p>This is related to <i>critical thinking</i>. This method of reasoning challenges one to adopt an attitude of fair-mindedness, intellectual caution and an openness to questions common or assumed beliefs. Critical thinkers will find supportable reasons to accept or reject an assumption and are never hesitant to seek an explanation of the “why” of an event.</p>
+<p><i>Elements from the foundation of the critical thinking process:</i></p>
+<ul>
+<li>a. Differentiating between fact and opinion.</li>
+<li>b. Determining cause-and-effect relationships</li>
+<li>c. Determining the accuracy and completeness of information presented.</li>
+<li>d. Recognizing logical fallacies and faulty reasoning.</li>
+<li>e. Developing inferential skills through deductive or inductive reasoning</li>
+</ul>
+
+<p><b>Definition of terms:</b></p>
+<ul>
+<li>✓ <i>Fact</i> - is a statement or observation that can be verified by other verifiable points of information, whereas an OPINION is merely one’s impression or personal belief. Factual data will generally guide the course and direction of the case, whereas opinions serve only as secondary, less valuable functions.</li>
+<li>✓ <i> Cause-and-effect</i> -thinking often serves as a directional purpose during the investigative process, as one or more facts generate further related factual insights.</li>
+<li>✓ <i>Faulty reasoning</i> - often centers on generalization, stereotyping, oversimplifying, or –incorrect assumptions</li>
+<li>✓ <i>Deductive reasoning</i> - forms a general conclusion prior to having a complete explanation based on facts. With the deductive conclusion in mind, the investigator considers the emerging evidence, contrasting it with the conclusion to determine its validity.</li>
+<li>✓ <i>An inductive reasoning</i> - is based on the results of further investigation and evidence gathering.</li>
+</ul>
+<li><b>Imagination and Curiosity</b>
+<ul>
+<li><i>Imagination</i> means forming mental images of what is not present, or creating new ideas by combining previous experiences – is indispensable in the many investigations that are not complete.</li>
+<li><i>Curiosity</i> is the desire to learn by being inquisitive (the eagerness of the investigator to know more about the crime).</li>
+</ul>
+</li>
+<li><b>Intuition</b> This is the immediate apprehension or cognition – quick and ready insight without the conscious use of reasoning. It has been pointed out that many police investigators have a “sixth sense” resulting in hunches that those outside the profession rarely perceive. This is often the result of experience and training.</li>
+<li><b>Observational ability</b> The act of observing is a noting and recording of facts.-Under most circumstances, the investigator will use the sense of seeing and hearing, the former being the more significant.</li>
+<li><b>Organizational ability</b> Like the successful business executive, the police investigator is continually processing various types of information. Written information, verbal information, current case assignments, and follow-ups of past investigation all require an ability to organize. The investigating officer is receiving and processing formal reports from a multitude of sources. This demands an orderly method of information retention that will result in the availability of records and facts when needed.</li>
+<li><b>Legal knowledge</b> Investigator must possess a solid grounding in criminal and to lesser degree, in civil law. The office must be able to distinguish between a criminal violation and a civil violation in order to determine appropriate action.</li>
+<li><b>Cultural understanding and a wide range of interest</b> An awareness and understanding of cultures different from the investigator’s own can be of great advantage. Such insight can assist appreciably in information gathering, interviewing, informant recruiting, and many other tasks commonly encountered during criminal investigation. Because specific behaviors and traits are unique to various groups, development of an awareness of cultural diversity can provide the investigator with new insights.</li>
+<li><b>Persistence</b> It is the ability of continuing the case in the face of opposition, or refusing to give up when faced with an adverse situation. To persist until all available facts of an investigation are known and until satisfied that further effort will be unproductive is the working definition of persistence for the investigator.</li>
+</ol>
+
+<h4>K. FORMS OF INVESTIGATION</h4>
+<p><i>Six Major Types:</i></p>
+<ol>
+<li><b>Formal Investigation</b> Refers to official inquiry conducted by a government agency in an effort to uncover facts and determine the truth.</li>
+<li><b>Inquest</b> It is an effort to search the basic cause of an incident such as the commission of a crime.</li>
+<li><b>Inquisition</b> A historical description than a current usage to describe any penetrating investigation concerning a religious issue.</li>
+<li><b>Probe</b> Similar to formal investigation, is an extensive, searching inquiry conducted by a government agency.</li>
+<li><b>Research</b> It is the most employed type of investigation refers to the careful patient investigations done by scientist or scholars in their efforts to identify original sources of data or causes of problem.</li>
+<li><b>Investigative Reporting</b> Relatively speaking, is a recent type of investigation pursued by the members of the press on their own initiative. It is design to satisfy two purposes:
+<ul>
+<li>To attract readers/viewers</li>
+<li>To get to the roots of the problem</li>
+</ul>
+</li>
+</ol>
+
+<h4>L. CATEGORIES OF CRIMINAL INVESTIGATION ACCORDING TO JOHN DEMPSEY</h4>
+<ol>
+<li>
+<b>Criminal Investigation vs Non-Criminal Investigation</b>
+<ul>
+<li>✓ Criminal Investigation - It usually carried out by the police with the goal of prosecuting the person responsible for the commission of a crime.</li>
+<li>✓ Non-Criminal Investigation - It involves on non-criminal incidents or events.</li>
+</ul>
+</li>
+<li>
+<b>Reactive Investigation vs Proactive Investigation</b>
+<ul>
+<li>✓ Reactive Investigation - It is an investigation initiated based on a complaint filed by the victim or any concerned citizen.</li>
+</ul>
+<p><i>Three categories of reactive investigation</i></p>
+<ul>
+<li>a. walk-through - The suspect could be easily determined and located. The detective must only observe the legal guidelines to reach a solution.</li>
+<li>b. where-are-they? - The appropriate type of investigation to use in cases to which the suspect is identified tentatively but has not been located. The case may have simple solution or it involves complex mystery.</li>
+<li>c. whodunit - It refers to cases in which no suspects are initially identified. The majority of crimes reported to the police under this category are rarely solved.</li>
+</ul>
+<ul>
+<li>✓ Proactive Investigation - It is conducted by the police based on their own initiative. These are designed to catch a criminal in the act of committing a crime, rather than waiting until a crime is reported by a concerned citizen.</li>
+</ul>
+<p><i>Categories of Proactive Investigation</i></p>
+<ul>
+<li>a. Decoy Operations - Are of blending and decoy types. In blending type, officers dressed in civilian clothes try to blend into an area to catch criminals in flagrante delicto.</li>
+<li>b. Undercover operations - Usually in the form of buy-bust and entrapment.</li>
+</ul>
+<ul>
+<li>Buy-bust operation is commonly used in catching drug-traffickers whereby an undercover officer usually pose as buyers of illegal drugs.</li>
+<li>Entrapment on the other hand involves duping someone who has intentions to commit a crime and then plan but upon consummating the crime, they are arrested right there and then.</li>
+</ul>
+</li>
+<li>
+<b>OVERT INVESTIGATION vs COVERT INVESTIGATION</b>
+<ul>
+<li>Overt Investigation - It is conducted openly.</li>
+<li>Covert Investigation - It is conducted in secret.</li>
+</ul>
+</li>
+</ol>
+ 
+<h4>HISTORICAL BACKGROUND OF INVESTIGATION</h4>
+<ul>
+<li>2100 B.C. BABYLON: as civilization developed, social and cultural traditions were codified into formal laws. The Code of Hammurabi was then implemented to deter those who refused to obey the law. It imposes the Lex Taliones principle.</li>
+<li>5th CENTURY B.C. ROME: Rome created the first specialized investigative unit. It was named as QUESTORS/TRACKERS/MURDERERS due to their cruel treatment to suspects in investigating crimes.</li>
+<li>6th CENTURY B.C. ATHENS: Unpaid magistrates (judges), were appointed by the citizens to make decisions for the cases presented to them.</li>
+<li>9th CENTURY. ENGLAND: King Alfred the Great established a system of “mutual pledge” (social control), which organized for the security of the country into several levels:</li>
+<li>AT ABOUT THE TIME OF CHRIST, ROME: The Roman Emperor Augustus picked out special, highly qualified members of the military to form the Praetorian Guard, the Praefectus Urbi and the Vigiles of Rome.</li>
+<li>1720’s, ENGLAND: JONATHAN WILD – He was a buckle maker and a brothel operator; a master criminal who became the London’s most effective criminal investigator.</li>
+<li>1750s, ENGLAND: HENRY FIELDING – An English man who wrote a novel entitled “TOM JONES” and was appointed as magistrate (chief) for the areas of Westminster and Middle Age, London. He was the creator of the Bow Street Runners.</li>
+<li>1753, ENGLAND: JOHN FIELDING – The younger brother of Henry Fielding who took over the control of Bow Street Court in 1753. DESPITE OF HIS CLOSED VISION (BLIND), HE GUIDED THE RUNNERS, THEY BECAME QUITE EFFECTIVE.</li>
+<li>1800, LONDON: PATRICK COLQUHOUN – A prominent London President who proposed the unique idea of creating sizeable uniformed force to police the city of London in order to remedy the public outcry concerning the increase of criminality during the early 1800s.</li>
+<li>EARLY 18TH CENTURY, ENGLAND: The first body of public-order officers to be named police in England was the Marine Police; a force established in 1798 to protect merchandise in the port of London.</li>
+<li>1811, FRANCE: EUGENE “FRANCOIS” VIDOCQ - established a squad of ex-convicts to aid the Paris Police in investigating crimes. He worked under the theory of “Set a thief to catch a thief.” He introduced the concept of “Trade Protection Society,” which became the forerunner of our present-day credit card system. He is credited, as the founder of La Surete, France’s National Detective Organization.</li>
+<li>1829, LONDON: ROBERT PEEL – The founder and chief organizer of London Metropolitan Police. He introduced the techniques in detecting crimes such as detectives concealing themselves, secretly photographing and recording conversations.</li>
+<li>1833, ENGLAND: London Metropolitan Police employed the first undercover officer.</li>
+<li>1835, TEXAS RANGERS was organized as the first law enforcement agency with statewide investigative authority. This is the forerunner of the Federal Bureau of Investigation (FBI).</li>
+<li>1839. BIRTH YEAR OF PHOTOGRAPHY: WILLIAM HENRY FOX TALBOT explained a photographic process he had invented to the Royal Society of London.</li>
+<li>(1847-1915), DR. HANS GROSS – The earliest advocate of criminal investigation as a science.</li>
+<li>1852, U.S.A: CHARLES DICKENS is a great novelist in which through his story entitled bleak house, he introduced the term detective to the English language (Adams & Taylor, 1995).</li>
+<li>1852, U.S.A: ALLAN PINKERTON was the America’s foremost private detective. This individual truly deserves the title of “America’s Founder of Criminal Investigation.” Among methods pioneered were “shadowing,” the art of suspects surveillance, “roping,” working in undercover capacity, they have the motto, “We never sleep.”</li>
+<li>1856, U.S.A: KATE WAYNE: The first woman detective in the history of criminal investigation. She was hired by the Pinkerton Agency and contributed to the resolutions of big cases of the United States of America.</li>
+<li>1866, U.S.A: THOMAS BYRNES – He is an unusually keen-minded individual who trained his detectives in recognizing individual criminal techniques. He founded the criminal “modus operandi,” or method/mode of operation.</li>
+<li>1866, LIBERTY, MISSOURI, USA: THE JESSIE JAMES GANG made the first hold-up which marks the beginning of the gang’s 15 year hold-up and robbery spree (12 bank hold-ups and 12 train stage coach robberies in 11 states). Clay County Savings Association was their first victim and their take was $60,000.00.</li>
+<li>1876, ENGLAND: HOWARD VINCENT – He headed the newly organized Criminal Investigation Department in Scotland Yard.</li>
+<li>1882, FRANCE: ALPHONSE BERTILLON – A French Police Clerk who introduced and established the first systematic identification system based on the Anthropological Signalment (Anthropometry). He is considered as the founder of Criminal Investigation.</li>
+<li>1887, DR. ARTHUR CONAN DOYLE – He popularized the scientific Criminal Investigation by creating the fictional detective Sherlock Holmes and his friend Watson.</li>
+<li>1892, ENGLAND: FRANCIS GALTON – An English man who published his study on classifying fingerprints and recognized the uniqueness of the fingerprints to be used as evidence against a suspect.</li>
+<li>1909-1924 JOHN EDGAR HOOVER – He became the head of the Federal Bureau of Investigation.</li>
+<li>1913, PHILIPPINES – The genesis of Criminal Investigation in the Manila Police Department, presently the Western Police District took place.</li>
+<li>1918, ENGLAND: a new concept was introduced in the field of Criminal Investigation. This is known as “Team Policing.”</li>
+<li>1954, USA: DR. PAUL KIRK – The best known Criminalist who headed the Department of Criminalistics at the University of California, USA.</li>
+<li>1966, USA: MIRANDA Vs ARIZONA – The US Supreme Court established procedural guidelines for taking criminal confessions. The case is the origin of the present Miranda rights of every accused under the custody of police.</li>
+</ul>
+
+<h4>RELEVANT LAWS/ PROVISIONS APPLICABLE IN CRIMINAL INVESTIGATION</h4>
+<ul>
+<li>ACT No. 175 = The law that establishes the Insular Police Force which was entitled “An Act Providing For The Organization And Government of an Insular Constabulary.” It is the organic act creating the Philippine Constabulary (PC). Approved July 18, 1901.</li>
+<li>ACT No. 225 = This is the law which established the Philippine Constabulary. Approved October 3, 1901.</li>
+<li>REVISED ADMINISTRATIVE CODE OF 1917, SECTION 825 = The Law stated that the Philippine Constabulary is a national Police Institution for preserving the peace, keeping the order and enforcing the law.</li>
+<li>RA No. 4864 = The law otherwise known as the Police Act of 1966; it created the Office of the Police Commissioner (now National Police Commission). It was under the Office of the President and was created as the supervisory agency to oversee the training and professionalization of the local Police forces.</li>
+<li>Proclamation No. 1081 = was the date of declaration of Martial Law in the country by the former president of the Philippines Ferdinand E. Marcos on September 21, 1972. Consequently, military officers from the Philippine Constabulary (PC) were designated as Officers-in-Charge of the respective police department of the different cities and municipalities and took control of the supervision, administration and operation thereof. Those were the days where a young first lieutenant of the PC requires a peace officer with a higher rank including the chief of police to salute him.</li>
+<li>PD No. 421 = This is the law that integrates the police force in greater scope in Manila area to test its effectiveness particularly the first four cities: Manila, Quezon, Caloocan and Pasay. It was Mayor Arsenio Lacson who proposed the idea that police should be integrated.</li>
+<li>PD No. 482 = The law that integrates the police force in the provincial level particularly the provinces of Pampanga, Nueva Ecija, Bulacan, and Misamis Oriental. This was approved June 13, 1974.</li>
+<li>PD No. 765 = The law which stipulated that the office of the National Police was established under the office of the Ministry of the National Defense (now Department of National Defense). Approved August 8, 1975.</li>
+<li>RA No. 6975 = The law otherwise known as the Department of Interior and Local Government (DILG) Act of 1990. This is the law that created the PNP and subsequently dissolving the PC whose officers and rank and file were given the privilege either to join the AFP or the PNP within the period as provided therein.</li>
+<li>RA No. 8551 = This law is known as The PNP Reform and Reorganization Act of 1998 which is at present is the operational law that governs over the PNP. This was approved February 25, 1998.</li>
+<li>1987 PHL CONSTITUTION, Art 3, Sec. 12(1) = “Any person under investigation for the commission of an offense shall have the right to be informed of his right to remain silent and to have a competent and independent counsel preferably of his choice.</li>
+<li>1987 PHL CONSTITUTION, Art 16, Sec 6 = “The state established and maintained one police force, which shall be National in Scope and Civilian in Character, to be administered and controlled by the National Police Commission. The authority of the local executives over the police shall be provided by law.”</li>
+<li>RA No. 7438 = An act defining certain rights of person arrested, detained or under custodial investigation as well as the duties of the arresting, detaining, and investigation officers and providing penalties for violation thereof.</li>
+</ul>
+</section>
+<hr>
+ 
+<section id="lesson2">
+<img src="c3.jpg" width="500" height="300" alt="CDI1">
+<h3>CDI 1 LESSON 2: Criminal Responsibility and Investigative Police Power</h3> 
+
+<li><b>Criminal Responsibility</b> - The obligation of a person for charges resulting from their criminal act. Since crime in its social context includes the <i>culture of a certain group</i>, the investigator must remember that each culture may vary and shift from one another.</li>
+<li><b>Culture</b> - refers to the characteristics of a certain groups of people which commonly include their way of living, language , religion, social habit, beliefs, attitude and other traits whereby people from another culture will recognize them.</li>
+<li><b>PD 1508</b> - as amended cited that <i>"the customs and traditions of indigenous cultural communities shall be applied in setting disputes between members of the cultural communities"</i>(paragraph 3, Section 412 of RA 7160).</li>
+<p>Criminal responsibility is also affected by some other factors such as age or the soundness of the mind of the presumed criminal, these are <i>minors and lunatics</i>.</p> 
+<ul>
+<li>Technically, the term minor, child or children refers to someone who is not yet in their puberty stage.</li>
+<li>Puberty on the other hand is the stage wherein the child is capable of reproduction.</li>
+<li>Legally, <i>child</i> is defined as any person below the age of 18 years (par.5 section 4, RA 9344)</li>
+<li>Legally, <i>children</i> refers to a person under 18 years of age or those over, but are unable to fully take care of themselves or protect themselves from abuse, neglect, cruelty, exploitation or discrimination because of physical or mental disability or condition (par.1, section 3, RA 7610).</li>
+<li>Lunatics: Individuals with unsound minds; not criminally responsible if they cannot care for themselves even above the age of emancipation.</li>
+<li>Age of emancipation: Life stage where parental authority ends (18 years old in the Philippines).</li>
+<li>RA 9344 (as amended): Children 15 years old and below at the time of the crime are automatically exempt from criminal responsibility.</li>
+</ul>
+
+<h4><b>INVESTIGATIVE POLICE POWER</b></h4>
+<p>The Philippine National police as the force in the country that are vested with the power to affect investigation of cases as a result of crime commission.</p>
+<ul>
+<li><i>Police Power</i> - a regulatory tool for the government to control, maintain, and ensure lawful conduct.</li>
+<li><i>Investigative Police Power</i> - the police’s capacity to initiate investigations into cases that violate the law (a mandatory obligation).</li>
+</ul>
+
+<h4>TERMS</h4>
+<ul>
+<li>Presumption of Innocence - every person is considered innocent until proven guilty beyond reasonable doubt.</li>
+<li>Beyond Reasonable Doubt - guilt based on moral certainty, assessed by the court during trial.</li>
+<li>Moral Certainty - is a sense that a person is proven guilty based on how the court appreciated the evidence presented during trial which produces a conviction.</li>
+<li>Conviction - is a judgement rendered by the trial court that the accused person is guilty of the crime charge against him.</li>
+</ul>
+
+<h4>Substantive vs. Procedural Criminal Investigation:</h4>
+<table border="1">
+<tr>
+<td>Substantive Criminal Investigation</td>
+<td>Procedural Criminal Investigation</td>
+</tr>
+<tr>
+<td>refers to the knowledge, nature, and implication of the different crimes that investigator should know and possess</td>
+<td>refers to the knowledge regarding the rules on how pieces of physical evidence should be processed in order to maintain its integrity during the presentation and be given credit by the trial court.</td>
+</tr>
+</Table>
+
+<h4>KEY TERMS</h4>
+<ul>
+<li><i>Physical Evidence</i> - refers to any material or substance which is found in the crime scene.</li>
+<li><i>Crime Scene</i> - refers to the area where the crime took place and where all pieces of physical evidence were gathered and collected.</li>
+<li><i>Accused</i> - refers to the person brought before the court of law trial.</li>
+</ul>
+
+<h4>EVIDENCE REQUIREMENTS (Philippine Rules of Court)</h4>
+<ol>
+<li><b>Evidence must be relevant</b> - logically connected to the case.</li>
+<li><b>Evidence must be competent</b> - it is admissible which it does not violate procedural rules (shabu seized with a warrant is competent).</li>
+</ol>
+ 
+<h4>GENERAL CLASSIFICATION OF EVIDENCE</h4>
+<ul>
+<li><b>Object Evidence</b> - refers to the physical evidence from the crime scene.</li>
+<li><b>Testimonial Evidence</b> - referd to the statements from eyewitnesses or those with knowledge of the crime.</li>
+<li><b>Documentary Evidence</b> - written/electronic records (texts, emails, etc.).</li>
+</ul>
+ 
+<h4>CLASSES OF EVIDENCE</h4>
+<ol>
+<li><b>Direct Evidence vs. Circumstantial Evidence</b></li>
+<ul>
+<li><i>Direct Evidence</i> - evidence which is directly proves the case under invedtigation.</li>
+<li><i>Circumstantial Evidence</i> - these are the combinations of the different events which is combined may produce a conviction.</li>
+</ul>
+<li><b>Corroborative Evidence vs. Cumulative Evidence</b></li>
+<ul>
+<li><i>Corroborative Evidence</i> - there are evidences which have a different character from the one previously offered</li>
+<li><i>Cumulative Evidence</i> - these are evidences which have a similar nature and character to the one previously offered</li>
+</ul>
+<li><b>Positive Evidence vs. Negative Evidence</b></li>
+<ul>
+<li><i>Positive Evidence</i> - evidence offered by a witness in which he clearly manifest that an event or scenarion exist or did not exist.</li>
+<li><i>Negative Evidence</i> - evidence offered by a witness in which he is not certain as to whether an event or scenario exist or did not exist.</li>
+</ul>
+<li><b>Prima facie vs. Rebuttal Evidence</b></li>
+<ul>
+<li><i>Prima facie Evidence</i> - evidence offered which may produce a conviction if no rebuttal evidence can be shown.</li>
+<li><i>Rebuttal Evidence</i> - evidence offered to contradict evidence previously offered.</li>
+</ul>      
+</ol>
+ 
+<h4><i>Approaches and Tools in Criminal Investigation</i></h4>
+<p>The manner how investigator starts learning facts about the crime is significant in leading him as to the motive of the perpetrator base on the arrangement of physical evidence in the crime at the time they were seen for collection.</p>
+<li><b>Motive</b> is the moving power and caused that induces an individual to perform an act which is defined as a crime.</li>
+<li><b>Approach in investigation</b> this is the manner how the investigator starts learning facts about the crime.</li>
+<p>   Criminal investigation can be based on the following approaches considering the type of crime and the manner how it was collected such that:</p>
+<ul>
+<li><b>Inductive Approach</b>: Starts with specific evidence to draw general conclusions about the crime.</li>
+<li><b>Deductive Approach</b>: Starts with general observations (e.g., corpus delicti) to analyze specific evidence.</li>
+</ul>
+ 
+<h4>CORPUS DELICTI (body of the crime) EXAMPLES:</h4>
+<ol>
+<li>Dead body in murder/homicide cases.</li>
+<li>Stolen property in theft/robbery cases.</li>
+<li>Deprivation of liberty in kidnapping/serious illegal detention cases.</li>
+</ol>
+
+<h4>TOOLS IN CRIMINAL INVESTIGATION</h4>
+<ol>
+<li><b>Information</b>: Data needed to guide investigations.</li>
+<li><b>Interview and Interrogation</b>: Both aim to gather information, but differ in approach:
+<ul>
+<li>Interview: Gentle, used with complainants, victims, or witnesses.</li>
+<li>Interrogation: Intrusive, used with suspects or hostile witnesses.</li>
+</ul>
+</li>
+<li><b>Instrumentation</b>: Methodology used throughout the investigative process.</li>
+</ol>
+
+<h4>CARDINAL POINTS AND METHODS OF IDENTIFICATION</h4>
+<p>A series of questions and procedures should be set in order to produce a fruitful result. In the conduct of investigation, the investigator must note the cardinal points in criminal investigation that address the following question:</p>
+<ol>
+<li>What act was performed in which the law defined it as a crime?</li>
+<li>Who committed the act in which the law define it as crimes?</li>
+<li>Where did this act, as defined by law as a crime, happen?</li>
+<li>When did this act, as defined by law as a crime, happen?</li>
+<li>Why was this act, as defined by law as a crime, performed?</li>
+<li>How did this act as defined by law as a crime, happened?</li>
+</ol>
+<p><b>Investigative process</b> - is define as the procedure taken by the investigator which commence from the time the crime was reported up until it was brought before the court for the trial.</p>
+<p>Along with the investigative process, the investigator must establish that a crime has been committed and the person suspected should be held for trial. In the process of establishing that a crime was deemed committed, tbe following should be noted such that:</p>
+<ol>
+<li>Investigator must prove that the accused is guilty.</li>
+<li>Investigator must ensure that the accused was identified by competent witness.</li>
+<li>Investigator must confirm evidence links to the accused/group.</li>
+<li>Investigator must ensure evidence recovered matches what is presented in court.</li>
+<li>Investigator must remember that conviction will depend as to how he will establish the elements of the crime alleged.</li>
+</ol>
+<p>However, what happen if investigator fails to accomplish all those enumerated?</p>
+<p>
+There is now a greater tendency that the case will be dismissed. In the eyes of the law,the case is deemed <i>dismissed</i> if there are some <i>technical errors committed</i> which includes but not limited to <i>tampered evidence</i> break in the chain of custody or the prosecution had not established the guilt of the accused beyond reasonable doubt and other.
+</p>
+ 
+<h4>Key Terms</h4>
+<ul>
+<li><b>Tampered Evidence</b> - refers to those evidence which by its nature is false, altered or otherwise questionable in its existence or production.</li>
+<li><b>Chain of Custody</b> - refers to the transfer of evidence from one person who holds supervision or care of such evidence to another from the time itvwas gathered at the crime scene up to the time it will be presented in court.</li>
+</ul>
+<p><b>Methods of Investigation</b> - refers to the ways and means employed to uncover the personality of the person who may have committed an act in which under the existing law is regarded as a crime.</p>
+<ol>
+<li><i>Identification by witness</i> - through eyewitnesses who saw the perpetrator during the crime.</li>
+<li><i>Identification through Physical Evidence</i>
+<ul>
+<li>Associative Evidence - Materials owned by the perpetrator left at the crime scene.</li>
+<li>Tracing Evidence - Materials taken by the perpetrator from the scene (common in theft/robbery).</li>
+</ul>
+</li>
+<li><i>Identification through Forensic Science</i> - Using expertise like DNA, fingerprint analysis, or odontology.</li>
+</ol>
+<p>In legal perspective, the law and the Revised Rules of the Court define and qualify a witness as "any person who can perceive, capable of perceiving and can make known his perception to others" can be a witness. Under the Revised Rules of Court, the law further classify witness as either:</p>
+<ul>
+<li><b>Ordinary Witness</b> - testifies about personal knowledge (e.g., identity, handwriting, mental state of the accused).</li>
+<li><b>Expert Witness</b> - Offers opinions based on specialized knowledge/skills (e.g., investigators, forensic examiners).</li>
+</ul>
+
+<h4>PROCEDURE IN CRIMINAL INVESTIGATION</h4>
+<p>As general rule, all crime scene investigation must be done by the police station who has the territorial jurisdiction of the crime incident unless otherwise specified by higher authorities to be investigated by some other unit or agencies and must be recorded in the official pomice blotter.</p>
+ 
+<h4>KEY TERMS</h4>
+<ul>
+<li><i>Territorial Jurisdiction</i> means the crime incident happened within the area or place that a certain police station holds or covers.</li>
+<li><i>Police Station</i> refers to the office of the local police that has jurisdiction within the area and exercises control over the community and persons movement by enforcing the laws necessary for the maintenance of peace and order.</li>
+<li><i>Crime scene</i> refers to the location where the crime occurred and physical evidence is found.</li>
+<li><i>Crime Incident</i> refers to the occurence of a certain crime.</li>
+</ul>
+
+<h4>HOW POLICE ARE NOTIFIED OF CRIMES:</h4>
+<ol>
+<li>A concerned citizen witnesses the incident.</li>
+<li>Accidental discovery by a citizen.</li>
+<li>Police officer on patrol observes the act.</li>
+</ol>
+
+<h4>FIRST RESPONDER DUTIES:</h4>
+<ol>
+<li>Proceed to the scene and validate information.</li>
+<li>Cordon and isolate the area to protect evidence.</li>
+<li>Record arrival time and relevant facts.</li>
+<li>Identify witnesses and conduct preliminary interviews.</li>
+<li>Arrest suspects or recommend dragnet operations to seal exits.</li>
+<li>Take dying declarations from injured persons (statements by those facing imminent death, competent to testify).</li>
+<li>Evacuate wounded/killed persons.</li>
+<li>Conduct initial investigations and brief the investigating team.</li>
+<li>Conduct initial inventory of evidence (signed by SOCO and investigators).</li>
+</ol>
+
+<h4>INVESTIGATIVE TEAM COMPOSITION:</h4>
+<ol>
+<li>Team Leader</li>
+<li>Assistant Team Leader</li>
+<li>Measurer</li>
+<li>Sketcher</li>
+<li>Photographer</li>
+<li>Evidence Collector</li>
+<li>Master Note Taker</li>
+<li>Evidence Custodian</li>
+</ol>
+
+<h4>TEAM RESPONSIBILITIES:</h4>
+<ul>
+<li>Record arrival details and crime scene information.</li>
+<li>Photograph/videotape the scene.</li>
+<li>Arrest suspects if identity is apparent.</li>
+<li>Separate witnesses for individual statements.</li>
+</ul>
+
+<h4>CRIME SCENE PROCESSING</h4>
+<p>Prioritize human life while securing/preserving the scene using the “MAC Rule”:</p>
+<ol>
+<li><b>Mutilate</b>: Do not remove anything from the scene (follow the “Golden Rule” of crime scenes).</li>
+<li><b>Alter</b>: Do not change anything in the scene.</li>
+<li><b>Contaminate</b>: Do not add anything to the scene.</li>
+</ol>
+<p><b>Golden rule:</b> <i>Do not touched, altered or removed any object at the crime scence unless it is properly marked measured, sketched and/or photographed.</i></p>
+<ul>
+<li><b>Transient evidence</b> - are those evidence when not collected at appropriate time may diminish or loss its value such as urine, blood, semen, etc.</li>
+<li><b>Fragile evidence</b> - are those evidences which may be broken if collected inattentivelt.</li>
+</ul>
+
+<h4>METHOD OF SEARCH</h4>
+<p>Systematic procedures to recognize, collect, and preserve evidence:</p>
+<ol>
+<li><b>Strip Method</b>: Straight, parallel paths across the area (used for rectangular spaces).</li>
+<li><b>Double Strip/Grid Method</b>: Two rounds of strip searches at right angles to each other.</li>
+<li><b>Spiral Method</b>: Circular paths, starting from the center (inward) or outside (outward) (used for circular/large open areas).</li>
+<li><b>Wheel/Radial Method</b>: Starts at the center and follows straight paths outward (best with multiple searchers).</li>
+<li><b>Zone Method</b>: Divides the scene into quadrants; each quadrant uses a suitable search method (for wide-ranging scenes).</li>
+</ol>
+
+<h4>MARKING, TAGGING, AND COLLECTING OF EVIDENCE</h4>
+<p>After searching, evidence must be:</p>
+<ul>
+<li><b>Marked</b>: Identified with symbols/numbers.</li>
+<li><b>Tagged</b>: Labeled with item details, date, and collecting officer’s initials.</li>
+<li><b>Collected</b>: Gathered and transferred to the appropriate office for custody.</li>
+</ul>
+
+<h4>PHOTOGRAPHING THE CRIME SCENE</h4>
+<p>In processing the crime scene, investigating team must consider the proper taking of photographs and the making of sketch. Photogrqphs should depict the actual scenario of the crime scene and portray the proper placement of the individual evidence.</p>
+<p><i>Investigators notebook</i> - refers to the pad of paper susch as work pad, tickler or notepad and the like which is use to remember the details regarding the commission of the crime.
+</p>
+<ol>
+<li><b>General View</b>: Taken outside the scene to show location/direction.</li>
+<li><b>Medium View</b>: Shows divisions of the scene to clarify the crime’s nature.</li>
+<li><b>Close-Up View</b>: Focuses on individual evidence to show how the crime was committed.</li>
+</ol>
+<ul>
+<li><b>Progressive Photography</b>: Shots from long, mid, and close ranges to show evidence relationships.</li>
+</ul>
+
+<h4>PHOTOGRAPHY GUIDELINES:</h4>
+<ol>
+<li>Capture overall shots with identifying landmarks (street signs, etc.).</li>
+<li>Photograph all rooms, even those not directly linked to the crime.</li>
+<li>Take photos from at least 2 opposite corners (4 corners preferred).</li>
+<li>Photograph from above/ceiling level to avoid missing evidence.</li>
+<li>Maintain a photo log during processing.</li>
+</ol>
+
+<h4>SKETCHING THE CRIME SCENE</h4>
+<p>Sketches must portray the scene accurately, including:</p>
+<ol>
+<li><b>Title</b>: Basic case details (crime nature, time/date, location, preparer name).</li>
+<li><b>Measurement</b>: Dimensions and distances between objects.</li>
+<li><b>Essential Items</b>: Physical evidence found at the scene.</li>
+<li><b>Legend</b>: Words/numbers representing items in the scene.</li>
+<li><b>Compass Direction</b>: North orientation when the sketch was drawn.</li>
+<li><b>Scale of Proportion</b>: Sketch-to-actual size ratio.</li>
+</ol>
+
+<h4>SKETCH TYPES:</h4>
+<ol>
+<li><b>Floor Plan/Bird’s Eye View</b>: Drawn from above.</li>
+<li><b>Elevation Sketch</b>: Shows one side of an area.</li>
+<li><b>Exploded View Sketch</b>: Shows relationships between parts of the scene.</li>
+<li><bCross Projection Sketch</b>: Flattens walls/ceilings for clarity (used if evidence is on walls/ceilings).</li>
+</ol>
+
+<h4>SKETCHING GUIDELINES:</h4>
+<ul>
+<li>Use capital letters for scene parts/accessories; numbers for individual evidence.</li>
+<li>Indicate object positions and relationships.</li>
+<li>Use standard symbols and arrows for direction.</li>
+<li>Be consistent with measurement units (cm, inches, meters, etc.).</li>
+</ul>
+
+<h4>MEASUREMENT METHODS:</h4>
+<ol>
+<li><b>Rectangular Method</b>: Use a fixed post at a right angle as a base.</li>
+<li><b>Triangulation Method</b>: Use two fixed points to plot evidence location.</li>
+</ol>
+</section>    
+<hr> 
+    
+<section id="lesson3">
+<img src="c4.jpg" width="500" height="300" alt="CDI1">
+<h3>CDI 1 LESSON 3: Warrantless Arrest and Detention</h3>
+    
+<p>
+<b>Arrest</b> - reffered to as the taking of person suspected to have committed an act to which the law define it as a crime into the custody of any law enforcement agencies who has the authority to do so in order to answer quiries in line with matters cincerning the commission of the crime. 
+(<i>Section 1, Rule 113 define arrest as the takinh of person into custody of law in order that he may bound to answer for the commission of offense.</i>)
+</p>
+<p>
+<b>Warrant of Arrest</b> - defined as the document from court ordering and directing any law enforcer to apprehend and detailn any person whosr name will appear in the warrant for him to answer matters regarding the commision of a crime.
+</p>
+<p>
+<b>Warrantless Arrest</b> - define as the arrest by any law enforcer without thr benefit of a warrant. Arrest without a warrant is possible provided that either of the following circumstances is present:
+</p>
+    
+<ol>
+<li><i>In flagrante delicto</i> - caught in the act, that the person to be arrested is about to comit.</li>
+<li><i>Hot pursuit operation</i> - the person to be arrested have committed an act to which the law define it as a crime and the person making the arrest have probable cause that the same person is probably guilty of a crimr.</li>   
+<li><i>Escapee</i> - the person to be arrested is one who escape from penal confinement. </li>    
+</ol>
+    
+<p>
+<b>Inquest proceeding</b> - it will be done if the person was arrested without the benefit of a warrant.
+</p>
+<p>
+<b>Inquest</b> - defined as the informal and summary investigation conducted by public prosecutor in a criminal case involving person arrested without the benefit of a warrant to determine if the person so arrested should remain undrr custody and be charged accordingly.
+</p>
+    
+<h4>RUlES IN MAKING ARREST</h4>
+<ul>
+<li>Actual restraint or submission</li>
+<li>No unnecessary force</li>
+<li>Use only reasonable force</li>
+</ul>
+
+<h4>EXECUTION OF WARRANT</h4>
+<ul>
+<li>Can be served day or night</li>
+<li>Must inform the person of the warrant</li>
+ <li>Must be executed within 10 days</li>
+</ul>
+
+<h4>CUSTODIAL INVESTIGATION AND DETENTION</h4>
+<p>In Philippines, the right of the person arrested is originally defined under the Bill of Rights of the 1987 Philippine Constitution (Section 12, Article III) such that any person lawfully arrested and under investigation for the commission of a crime shall have the following rights:</p>
+<ul>
+<li>Right to remain silent</li>
+<li>Right to counsel</li>
+<li>Right to be informed of the accusation</li>
+</ul>
+
+<p>In addition to the above rights the state enacted the statutory law of RA 7438 which provides further the process of obtaining a confession to any person detained or under custodial such that:</p>
+<ul>
+<li>It must be assisted by counsel</li>
+<li>Rights must be explained in known language</li>
+<li>Report must be written and signed with counsel</li>
+</ul>
+
+<p>
+<b>Arbitrary Detention</b> - is a crime against the fundamental law of the state, committed by any public officers or employee in any of tbe following:
+</p>
+<ul>
+<li>12 hours - light felony</li>
+<li>18 hours - less grave felony</li>
+<li>36 hours - grave felony</li>
+</ul>
+
+<h4>TOOLS IN CRIMINAL INVESTIGATION</h4>
+<p><b>Information</b> - refers to the element of investigation necessary for gathering and collection of data.</p>
+<p><b>Intelligence</b> - refers to collated, analyzed and evaluated information appropriately acquired for a particular purpose .</p>
+<p><i>Sources of information</i> - is the network of data which can be linked or grouped in order to obtain a concrete and reliable information based on the prevailing need or as the need arises. Some of these common sources are:</p>
+<ol>
+<li><i>People as Source of Information</i></li>
+<ul>
+<li>A.Regular Source - information gathered through people.</li>
+<li>B. Cultivated Source - information generally taken through the use of informant or informer.</li>
+<li>C. Grapevine Source - informations are gathered from those who are in the underworld criminals or ex-convicts.</li>
+</ul>
+<li><i>Record as Source of Information</i></li>
+<ul>
+<li>A. Government Records - sources taken from government agencies.</li> 
+<li>B. Private Sources - sources usually taken from different private entities, business organization, public utilities and all other private sectors.</li>   
+<li>C. Internet Source - source of information is done througj searching specific details.</li>        
+</ul>
+</ol>
+
+<h4>TYPES OF INFORMANTS</h4>
+<p><b>Informant</b> - refers to any person who posses knowledge regarding crime, crime syndicate, or ongoing criminal activity and provide information with the police with or without consideration.</p>
+<p>Informer - referd to those person who are recruited or hired and paid in regular basis judt to provide information.</p>
+<p><i>Below are the common Types of Informants</i></p>
+<ol>
+<li><b>Anonymous</b> - unidentified or unknown informants.</li>
+<li><b>Double crosser</b> - informants who provide information in order also to gain informantion from the police.</li>
+<li><b>False informant</b> - informant who provide false information.</li>
+<li><b>Frightened informant</b> - informant who give information due to panic or anxiety.</li>
+<li><b>Mercenary</b> - informants who provide information in exchange for a reward.</li>
+<li><b>Self-aggrandizing</b> - informant who provides exaggerated information to the police in order to gain advantage or attention.</li>
+<li><b>Women</b> - most dangerous and difficult type of informant.</li>
+</ol>
+
+<h4>MOTIVES OF INFORMANTS</h4>
+<ol>
+<li><b>Civic mindedness</b> - informants provides information as a sense of duty and obligation to assist the police.</li>
+<li><b>Fear</b> - information due to oppression by enemies or other impending danger.</li>
+<li><b>Gratitude or gain</b> - informants who provides information to obtain a privelage towards the welfare of his family.</li>
+<li><b>Jealousy</b> - informant is pushed to provide information to the police due to his resentment to the acomplishments or possessions of another.</li>
+<li><b>Remuneration</b> - a person informs the police for some pecuniary or other material gain he is to receive.</li>
+<li><b>Repentance</b> - informants provides information as a sign of regret for what he has previously done.</li>
+<li><b>Revenge</b> - vengence is the sole purpose of the person in providing information to the police.</li>
+<li><b>Vanity</b> - person wants to gain favorable attention and importancr from the police.</li>
+</ol>
+
+<h4>LEGAL LIMITATIONS</h4>
+<ul>
+<li>RA 4200 - Anti-Wiretapping Law</li>
+<li>RA 10173 - Data Privacy Act</li>
+</ul>
+
+<h4>INVESTIGATIVE INTERVIEW</h4>
+<p>In order to attain a productive investigation, investigators must be knowledgeable and skilled in gathering information. One way of gathering information is done through a succrssful interview of witness, complainants or victims, and interrogation of suspects or any person accused of a crime.</p>
+<p><i>Information</i> - any data gathered in the course of investigation which will serve as a foundation in solving the case.</p>
+<p><i>Field Inquiry</i> - general questioning of all people present in the crime scene.</p>
+<p><i>Interview</i> - is a form of questioning style which involves the use of strong appeal or aura in order to gather information among persons who may have direct involvement of the crime.</p>
+<p>Note: <i>Interview is commonly done among the witness, complainants and victims of the crime and interrogations is usually done among those persons suspected to have committed a crime or those hostile witness.</i></p>
+
+<h4>CHARACTERISTICS OF A PRODUCTIVE INTERVIEWER</h4>
+<ol>
+<li><b>Self-reliance</b> - the investigators must be confident in doing the interview.</li>
+<li><b>Adaptability</b> - investigators must be flexible in different situations.</li>
+<li><b>Perseverance</b> - investigators must endure all obstacle that may come.</li>
+<li><b>Optimistic</b> - investigators must be positive in dealing all possible interviewee.</li>
+<li><b>Patience</b> - investigators must exert all possible effort to maintain a good attitute.</li>
+</ol>
+
+<h4>RULES IN INTERVIEW</h4>
+<ul>
+<li><b>Case review</b> - investigators must review the relevant facts about the case before proceeding to the interview of the interviewee. This will allow him to capture all unnecessary detail while doing the interview as well as prevent the loss of vital information to which the interview posses.</li>
+<li><b>Build rapport</b> - investigators must need to communicate properly. <b>Rapport</b> refers to the good relationship between the interviewer and the interviewee.</li>
+<li><b>Simple questions</b> - investigators should not allow the interviewee to be confused.</li>
+<li><b>Avoid implied questions</b> - investigators must not allow a question answerable by either "yes or no".</li>
+<li><b>Avoid leading questions</b> - investigatord must focus only to the important matters.</li>
+<li><b>Don not ramble</b> - investigators should ask one quedtions at a time. </li>
+<li><b>Good Closure</b> - investigators should be courteous and kind to the interviewee.</li>
+</ul>
+
+<h4>INTERROGATION</h4>
+<p>Successful investigation of the case cannot be done without the suspect being interrogated. Investigators must be skilled enough as it is expected that the suspect will not speak anything which will implicate them to the crime they have committed.</p>
+<p><b>Preliminary preparation</b> investigators must introduce himself before the conductof interrogation and must allow the subject to know the purpose of the same. </p>
+<p><i>Subject</i> - refers to the person who is placed for interrogation.</p>
+<p><b>Interrogation techniques</b> - refers to the method employed by the interrogator in questioning and eliciting relevant facts necessary for the conviction of the suspect.</p>
+<ol>
+<li><b>Strong approach</b> - investigators project a hostile personality toward the subject to create anxiety and fear in order to confess.</li>
+<li><b>Friendly approach</b> - interrogator manifests a sign of friendliness and offer help towards the subject.</li>
+</ol>
+
+<h4>CONFESSION AND ADMISSION</h4>
+<p><b>Confession</b> - direct acknowledgment of guilt.</p>
+<p><b>Admission</b> - indirect acknowledgment of facts.</p>
+    
+<h4>INSTRUMENTATION</h4>
+<p><b>Instrumentation</b> - is the application of instruments and the laws of physical sciences in the investigation and detection of crimes and criminals. This is otherwise known as Criminalistics. The persons applying the forensic sciences in crime detection are sometimes called Forensic Detectives.</p>
+<ol>
+<li><b>POLYGRAPHY OR LIE DETECTION TEST</b> - Up to now, there is no judicial ruling as to the admissibility of the result of polygraph examination. But as a part of police investigation, it is admissible at that point. Hence, the use of this science as part of criminal investigation is admissible as police procedure. William Marston is considered the father of modern polygraph.</li>
+<li><b>POLICE PHOTOGRAPHY</b> - The photograph of the crime scene and the pieces of evidence are real evidences because they are addressed to the senses of the court. Motion pictures taken during bank heist are important in the prosecution of criminals. William Henry Fox Talbot, Joseph Nicephore Niepce and Jacques Mande Daguerre are considered the pioneers of photography. They were the individuals who spread the photographic process that was patented by them.</li>
+<li><b>FORENSIC CHEMISTRY</b> - It involves the use of the science of chemistry in the examination of fibers, hairs, powder burns, blood, stain, paints, poisonous substances and other matters in their relevance to the investigation. The Forensic Toxicologist determines the qualitative and quantitative poison that may have caused the death and he alone is the authority concerning poisons.</li>
+<li><b>FORENSIC MEDICINE</b> - The Forensic Pathologist examines the cadaver of a person thru an autopsy in order to determine the cause of death as one of the elements of corpus delicti. This science could also approximate the time of death and other pertinent and relevant matters in the investigation. Based on history, the father of forensic medicine is Paulus Zacchias.</li>
+<li><b>FORENSIC BALLISTICS or FIREARMS IDENTIFICATION</b> - This is the science of firearms identification. In crimes involving the use of firearms, the bullets and shells found at the scene of the crime are compared microscopically with that of the suspected firearms. A firearm has its own individual characteristics different from others with the same class characteristics. When there are identical findings, the conclusion is that the ballistics evidence found at the crime scene was fired from the same firearm. The comparison microscope and other instruments are used in firearm identification. The father of forensic ballistics is Col. Calvin H. Goddard.</li>
+<li><b>DACTYLOSCOPY or PERSONAL IDENTIFICATION</b> - This is otherwise known as the science of fingerprint identification is one of the means to identify the suspect or unknown cadavers. It is based on the fact that no two persons have the same or identical fingerprints. Fingerprints have their own individuality and immutability. Edward Richard Henry is considered the father of fingerprinting in the world since his work has a great influence to several law enforcement agencies not only in the Philippines but to other countries. The fingerprint system that the Philippines is using is the combination of Henry-Galton and the FBI System with modification and extension.</li>
+<li><b>QUESTIONED DOCUMENTS EXAMINATION</b> - Suspected forged or falsified documents are subjected to animation by the Questioned Document Expert to establish if there is alteration, superimposition, or erasures, either mutually or chemically. A Forensic Chemist assists the expert if there is the use of chemicals in the forgery or falsification. Albert S. Osborn published his book entitled "Questioned Documents" that made him the most influential person on that field and making him the father of Questioned Documents.</li>
+<li><b>FORENSIC ODONTOLOGY</b> - The removal of dentures are of paramount importance in the identification of unknown bodies especially when other means of identification is lost due to burning or extremely advanced state of decomposition. The Forensic Dentist are the ones who conduct examination of dentures for the purpose of identification.</li>
+<li><b>FORENSIC PSYCHOLOGY</b> - This is a very recent science in the field of criminal investigation and detection. In the website of the FBI, the crime scene is examined by the Forensic Pathologist and from there, he could describe the unknown criminal, his deformities, height and even his way of living. In some cases, wonders were done with this new science.</li>
+<li><b>FORENSIC COMPUTER TECHNOLOGY</b> - This is the age of advanced information technology. Every human transaction today is with the use of these technologies. A new expert in the field of investigation and detection is the Forensic Computer Technologist who is now added to the list of experts in their own field of studies.</li>
+</ol>
+
+<h4>MODERN DISCOVERIES OF INSTRUMENTATION</h4>
+<ol>
+<li><b>DNA (DEOXYRIBONUCLEIC ACID)</b> - DNA Fingerprinting is considered to be the ultimate identification test in the conduct of criminal investigation. It provides 100 percent positive identification of a suspect whose blood, semen and/or other DNA-bearing body tissues of fluids were found at the crime scene or with the victim. The discovery in genetics is that no two persons have the same DNA profile, except the identical twins. The father of DNA is Sir Alec Jeffreys who discovered this branch of genetics in England. The DNA of an individual is formed by a combination of the DNA of the father and mother. The DNA profile is like a bar code that is found in every commercial product, printed on their package, wrapper, box, or container.</li>
+<li><b>HAIR EXAMINATION</b> - The roots of the hair when examined under this new technology will determine the presence of drugs taken by the person two years prior to the said examination.</li>
+<li><b>AUTOMATED FINGERPRINT IDENTIFICATION SYSTEM</b> - A questioned fingerprint is feed into the AFIS machine which will automatically search the files of fingerprints and renders report in matters of seconds.</li>
+<li><b>GLOBAL POSITIONING SYSTEM (GPS)</b> - This is for the effective identification on the location of criminals and objects thru modern and special gadgets. It points out the exact location of the subject or the person who committed the crime.</li>
+<li><b>NEXT GENERATION IDENTIFICATION (NGI)</b> - is an advanced biometric technology designed to enhance law enforcement capabilities to identify individuals more efficiently and accurately. Developed as an upgrade to the FBI’s previous Automated Fingerprint Identification System (AFIS), this NGI system integrates modern biometric techniques, including palm prints, facial recognition, improved fingerprint analysis, and iris scans.</li>
+<li><b>FORENSIC BULLET COMPARISON VISUALIZER (FBCV)</b> - Traditionally, forensic experts manually examine bullets to determine if they were fired from the same firearm, a process that is considered highly subjective, prompting the development of algorithmic methods to provide objective statistical support for comparisons. A new tool called the Forensic Bullet Comparison Visualizer (FBCV) has been developed to enhance the objectivity of bullet analysis.</li>
+<li><b>AUTOMATED FIREARM IDENTIFICATION</b> - The Integrated Ballistic Identification System (IBIS) offered by Forensic Technology is a cutting-edge solution for firearm and tool mark identification. This advanced system facilitates the sharing, comparison, and automated identification of significant quantities of exhibit information and images across a network of imaging sites. The latest generation of IBIS technology boasts exceptional 3D imaging, advanced comparison algorithms, and a robust infrastructure. It’s designed to meet the needs of police and military organizations, providing actionable information derived from firearms and their fired ammunition components.</li>
+<li><b>ARTIFICIAL INTELLIGENCE</b> - While artificial intelligence (AI) has been used in many other fields for decades, it is relatively new to forensic science. This is primarily because all evidence and the analysis must stand up in court. However, recent advancements have seen AI utilized successfully in all forensic components of a criminal case. While AI is most often used in digital forensics, it is increasingly being used to analyze a crime scene, compare fingerprint data, draw conclusions from photograph comparisons, and more.</li>
+<li><b>FORENSIC PALYNOLOGY</b> - Forensic palynology is a relatively new area for forensic scientists. Palynology is the study of pollen, spores, grains, and seeds, and can be used in forensics to identify a subject’s location. Pollen and spores are minute and can be deposited on skin and clothes largely undetected. Scientists have now developed techniques to gather and compare these trace materials and use them as evidence.</li>
+<li><b>HIGH-SPEED BALLISTICS PHOTOGRAPHY</b> - You might not think of it right away as a tool for forensic scientists, but ballistics experts often use high-speed cameras in order to understand how bullet holes, gunshot wounds, and glass shattering are created. Virtually anyone, from a crime scene investigator to a firearms examiner, can operate a high-speed camera without any additional education or training. Identifying and matching bullet trajectories, impact marks, and exit wounds must be done by someone with at least a bachelor of science in forensic science.</li>
+</ol>
+</section>
+<hr> 
+     
+<section id="lesson4">
+<img src="c5.jpg" width="500" height="300" alt="CDI1">
+<h3>CDI 1 LESSON 4: The Characteristics and Context of Intelligence</h3>
+<p><b>Intelligence</b> is used primarily to crack down organized crimes, defend from enemy attacks, and aid in the progress of either covert or overt operation.</p>
+<p><b> Overt Investigation</b> - means an operation conducted openly.</p>
+<p><b>Covert Investigation</b> - means an operation conducted in clandestine manner.</p>
+
+<ul>
+<li><b>A. Intelligence is the backbone of police operations</b></li>
+<p>no operation should be made without successful and accurate intelligence.</p>
+<li><b>B. Intelligence and operation are interdependent</b></li>
+<p> as intelligence provides valuable input for the effectiveness of police operation, in like manner, operation provides for the continuity of intelligence activities.</p>
+<li><b>C. Intelligence is continuous</b></li>
+<p>this implies that intelligence must not be disrupted and must be continuous following simple cycle from the time information is being collected in response to the nead, up to the time it  be processed and disseminated to the appropriate person.</p>
+<li><b>D. Intelligence must be useful</b></li>
+<p>This means that intelligence must meet the commanders need and should be relevant to the current operation.</p>
+<li><b>E. Intelligence must be available in time</b></li>
+<p>Intelligence must be communicated and disseminated to the appropriate person on time as information that is too adavance or late is useless.</p>
+<li><b>F. Intelligence operations require imagination and foresight</b><li>
+<p>Intelligence must be forecasted based on prudence with the intuition that information is possible to be collected from a particular source.</p>
+<li><b>G. Intelligence must be flexible</b></li>
+<p>it must be noted that intelligence is adaptable to every situation of all kinds as operation might vary depending on the purpose and occasion.</p>
+<li><b>H. Intelligence requires continuous security measures</b></li>
+<p>Take note to deny unauthorized disclosure or relevant information to enemy as well as provide protection in handling classified materials.</p>
+</ul>
+
+<h4>SCOPE OF INTELLIGENCE</h4>
+<ul>
+<li><b>National Intelligence</b> – a network of information concerning national policy and national security.</li>
+<li><b>Police Intelligence</b> – it is a collected, analyzed, collated and evaluated information concerning criminal investigation, criminal syndicate, organized crimes, and other police problems.</li>
+<li><b>Military Intelligence</b> – information regarding military activities which is at the same time essential to the different military operations.</li>
+<li><b>Criminal Intelligence</b> – refers to the knowledge essential to the prevention of crimes and the investigation, arrest and prosecution of criminal offenders.</li>
+<li><b>Internal Security Public Safety Intelligence</b> – refers to the knowledge essential to ensuring the protection of lives and properties.</li>
+<li><b>Strategic Intelligence</b> – a type of intelligence that is long range in nature and requires a longer period before being materialized and fully available.</li>
+<li><b></b>Line Intelligence</b> – a type of intelligence that is immediate in nature and can be available or developed within a short period of time.</li>
+</ul>
+<p>It includes knowledge of <b>People, Weather, Enemy, and Terrain (PWET)</b> which is fundamental in planning and conducting tactical and administrative operation in a counterinsurgency.<p>
+<ul>
+<li><b>i. People</b> – includes the living condition of people, sources of income, their education, government livelihood projects, and the extent of enemy influence the people.</li>
+<li><b>ii. Weather</b> – refers to the visibility, cloudy, temperature, precipitation, or windy of the climate.</li>
+<li><b>iii. Enemy</b> - refers to the study of location, strength, disposition, tactical capability, and vulnerability of the enemy.</li>
+<li><b>iv. Terrain</b> – relief and drainage system, vegetarian, surface material, manmade feature and some military aspects of terrain which includes cover and concealment, obstacle, critically key terrain features, observation and fields of fire and avenue of approach.</li>
+</ul>
+
+<p><b>Counterintelligence</b> is a type of intelligence employed to protect the interest and safeguar lives, property and important against possible entry or infiltration of enemy forces being lost, destroyed or stolen. This is also the phase of intelligence covering the activity devoted to destroying the effectiveness of hostile foreign activities and the protection of information against the following:</p>
+<ul>
+<li><b>A. Espionage</b> – refers to the stealing of vital information either physical or in electronic form.</li>
+<li><b>B. Subversion</b> – the recruitment of person who is working within an organization or employment of any person to an organization who will work secretly in attempt to undermine or overthrow its current system.</li>
+<li><b>C. Sabotage</b> – refers to the stealing of properties or destruction of any material to hamper or cause delay in the preparation or regular working duties.</li>
+</ul>
+
+<p>• In the field of <b>Civil Security</b> counterintelligence helps in providing measures that affect nonmilitary nationals who are residing in an area either permanently or temporarily.</p>
+<p>• In the field of <b>Counterintelligence Operation</b> it could either be Counter Human Intel, Counter Imagery Intel, or Counter Signal Intel.</p>
+
+<ul>
+<li><b>a. Counter Human Intel</b> – seeks to overcome enemy attempts to use human sources to collect information to conduct sabotage and subversion.</li>
+<li><b>b. Counter Imagery</b> – are actions such as surveillance radar, photo thermal and infrared system and rely heavily on pattern and movement analysis and evaluation of the enemey</li>
+<li><b>c. Counter signal Intel</b> – which determines enemy signal intel and related enemy weaknesses, capabilities and activitie, assess friendly operations to identify patterns, profiles and develop, recommend and analyze countermeasures.</li>
+</ul>
+
+<h4>TYPES OF COUNTERINTELLIGENCE</h4>
+<ul>
+<li><b>a. Passive Measures</b> – include protection of classified and sensitive information to the unauthorized individual through secrecy, communication security and other various safeguard.</li>
+<li><b>b. Active Measures</b> – are those measures that actively block the enemies' effort to gain information or engage in espionage, subversion, sabotage.</li>
+</ul>
+
+<p><b>Intelligence Cycle</b> is defined as the process of obtaining information which includes proper procedure and sequence is steps from planning, collection, collation, and the dissemination of information to appropriate persons.</p>
+<p><b>Mission</b> is the purpose why intelligence should be gathered and used for undertaking. This is considered as the <b>heart</b> of the intelligence cycle.</p>
+<p><b>Undercover Operation</b> is a form of investigative technique whereby an undercover agent usually assumes another identity to infiltrate the ranks of criminal syndicates.</p>
+ 
+<h4>UNDERCOVER AGENTS SHOULD HAVE THEIR BEST COVER AND COVER STORY</h4>
+<ul>
+<li><b>✓ Cover</b> - refers to the means as to how investigators will hide hir original identity.</li>
+<li><b>✓ Cover Story</b> - is the biographical portrayal of the investigator as to what role he will depict toward criminal syndicates while collecting information.</li>
+<li><b>✓ Cover support</b> - the person who provides support to the investigator.</li>
+<li>✓ Undercover operation is otherwise known as <i>ROPING</i> although most of the time it refers to the surveillance of certain activities or events.</li>
+</ul>
+
+<h4>UNDER COVER COULD EITHER BE ARTIFICIAL OR MULTIPLE TYPES OF COVER</h4>
+<ul>
+<li><b>✓ Artificial cover</b> is done if the undercover agent is modifying his identity based on the current operation or as the case may require.</li>
+<li><b>✓ Multiple covers</b> involve the use of different covers that will fit to a given situation.</li>
+</ul>
+
+<h4>3 TYPES OF ASSIGNMNENT</h4>
+<ul>
+<li><b>✓ Residential assignment</b> – means the undercover agent will gather intelligence in places where the subject lives.</li>
+<li><b>✓ Social assignment</b> – on the other hand is the employment of undercover agents in the hangout places or areas where the subject is frequent for fun or entertainment.</li>
+<li><b>Work assignment</b> – employment of undercover agents in areas where the subject works.</li>
+</ul>
+
+<h4>UNDERCOVER OPERATION IS COMPOSED OF THE FOLLOWING ELEMENTS:</h4>
+<ul>
+<li><b>✓ Head</b> -  the person who directs the organization conducting the undercover operation.</li>
+<li><b>✓ Target</b> - pertains to any person, place or things against which the undercover operation is to be conducted.</li>
+<li><b>✓ Agent</b> - refers to the person who will conduct the clandestine activity.</li>
+</ul>
+
+
+<p><b>Elitation</b> is a form of extracting information, done through an interview with the person who might possess valuable information concerning a person, event, organization or place without his knowledge or suspicion.</p>
+<p>In the elicitation process make sure that you have <b>a good approach and probing techniques.</b></p>
+<ul>
+<li><b>Approach</b> – refers to the manner as to how you start talking while probe refers to the manner will you keep the person talking.</li>
+<li><b>Safe house</b> – refers to a safe place where the investigator or his information will meet for briefing or debriefing purpose.</li>
+<li><b>Courier</b> – refers to the person who carries an information to another person. It could be through leaving a message in some place or drop.</li>
+</ul>
+
+<h4>BE REMINDED OF THE FOLLOWING WHILE CONDUCTING UNDERCOVER OPERATION:</h4>
+<ul>
+<li>Act naturally as possible</li>
+<li>Do not overplay your part</li>
+<li>Do not indulge in any activity, which is not in conformity with the assumed identity.</li>
+<li>Do not make notes unless they are to be mailed or passed immediately. Used codes or ciphers if possible.</li>
+<li>Do not use alcohol or any intoxicants except if necessary and limit the amount to avoid being drunk.</li>
+<li>Limit your association with women.</li>
+</ul>
+</section> 
+<hr>
+ 
+<section id="lesson5">
+<img src="c6.jpg" width="500" height="300" alt="CDI1">
+ <h3>CDI 1 LESSON 5: SURVEILLANCE</h3
+
+<p><b>Surveillance</b> is defined as the clandestine or secret observation of people, places or objects to acquire valuable information.</p>
+<p><b>Subject</b> refers to who or what is being observed which can be any person, place, property, vehicle, group of people, organization or subject as the target in conducting surveillance.</p>
+<p><b>Surveillant</b> – the agent or the person conducting surveillance or making observation. He is usually an investigator who disguises himself purposely for surveillance. The conduct of surveillance should be guided by a surveillance plan.</p>
+<p><b>Surveillance plan</b> – refers to the outline as to how surveillance should be conducted.</p>
+<p><b>Contact</b> – any person whom the subjects pick or deals with while he is under observation.</p>
+<p><b>Convoy</b> – an associate of the subject who follows him to detect surveillance.</p>
+<p><b>Decoy</b> – a person or object used by the subject in attempt to escape the eyes of surveillant.</p>
+<p><b>Burn out</b> – this happens when subject under surveillance becomes aware that he is under observation and identifies the observer.</p>
+<p><b>Log</b> – refers to the chronological record of activities that the subject and took place in the target area. Remember not to forget to take note of whatever happened and if possible, take photographs.</p>
+<p><b>Target area</b> refers to the area of surveillance activities.</p>
+
+<h4>TYPES OF  SURVEILLANCE</h4>
+<ol>
+<li><b>Stationary surveillance</b> – this surveillance is otherwise known as fixed, plant or takeout surveillance and is commonly done in one standard location.</li>
+<li><b>Rough tail or open tail</b> – known as rough shadowing and is commonly employed if the subject knows about the presence of the surveillant.</li>
+<li><b>Close tail or tight tail</b> – this tailing is employed when it is extremely important not to lose the subject and a constant surveillance is needed. </li>
+<li><b>Loose tail</b> – refers to the tailing commonly employed if the surveillant wants to remain undetected.</li>
+<li><b>Aerial surveillance</b> – this type of surveillance is done using helicopters or other aerial devices. This is commonly employed in areas that are not accessible to foot or surveillance vehicles.</li>
+<li><b>Audio or electronic surveillance</b> – this refers to the employment of bugging or wiretapping devices.</li>
+</ol>
+
+<h4>METHOD OF SURVEILLANCE</h4>
+<ul>
+<li>✓ The manner as to how surveillance is to be conducted, which includes the various procedures and techniques employed by an agent or surveillant.</li>
+<li>✓ This could be either be <i>one shadow, two-man shadow, or three-man shadow</i></li>
+</ul>
+
+<h4>PROCEDURES IN THE CONDUCT OF ONE-MAN SHADOW</h4>
+<ol>
+<li>Follow the subject but not too close. A distance that is enough for you to see the subject, but not too far to lose the subject.</li>
+<li>If the subject turns, you either follow his path or cross to the other side, whichever you think is practicable in the situation.</li>
+<li>Make a good decision as to where the subject will be going. In that case, the surveillant is at the advantage in taking the right position or placement while following the subject.</li>
+<li>Do not wear any apparel or clothing that are obvious or can catch the attention of the subject.</li>
+<li>Take photographs, if possible, especially those contacts by the subjects.</li>
+</ol>
+
+<h4>PROCEDURES IN THE CONDUCT OF TWO MAN SHADOW</h4>
+<ol>
+<li>The first surveillant should follow the subject while the second surveillant follows the first surveillant.</li>
+<li>Both surveillant should have a proportionate distance.</li>
+<li>If the subject either crosses the street or turns, allow the second surveillant to follow the subject.</li>
+<li>Make a good decision as to where the subject will be going.</li>
+<li>Regroup if chances are possible.</li>
+<li>Do not wear any apparel or clothing that are obvious or can catch the attention of the subject.</li>
+<li>Take photographs, if possible, especially those contacts by the subjects.</li>
+</ol>
+
+<p>An <b>agent</b> is defined as any person capable, skilled and competent in collecting, extracting, gathering, infiltrating, penetrating information of all kinds in various sources as well as knowledgeable in the science of disguise to avoid detection from the enemy or any unwanted forces while doing intelligence work.</p>
+
+<h4>PROCURING AGENTS</h4>
+<ol>
+<li><b>Agent of influence</b> – agents who use authority to gain information.</li>
+<li><b>Agent in place</b> – an agent who has been recruited by an intelligence service within a highly sensitive target.</li>
+<li><b>Double agent</b> – an enemy agent who has been captured.</li>
+<li><b>Expandable agent</b> – an agent through whom false information is leaked.</li>
+<li><b>Penetration agent</b> – an agent who has reached the enemy.</li>
+</ol>
+
+<h4>GENERAL CLASSIFICATION OF AGENTS</h4>
+<ol>
+<li><b>Principal agents</b> - these are the leader or management agent in the clandestine operation.</li>
+<li><b>Action agents</b> – these are those who conducts the clandestine operation which is further classified into:</li>
+<li><b>Espionage agent</b> – an agent responsible for the collection of information</li>
+<li><b>Propagandist</b> – these are agents who molds the attitude, action or opinion of an individual or a group of people</li>
+<li><b>Saboteur</b>– an agent directed to undertake action in line with destroying temporarily or permanently, any material, an article or property which is necessary in their normal operation.</li>
+<li><b>Guerrilla</b> – these are fighters who belong to a small, unofficial military group. They usually try to cause serious harm to the enemy during an active war.</li>
+<li><b>Strong arm</b> - these are those agents who provide special protection in times of dangerous phase of clandestine operation</li>
+<li><b>Provocateur</b> – these are agents who induces the enemy to act in their own detriment or put them in disadvantage.</li>
+<li><b>Support agents</b> - these are those agents who engage in activities in line with giving support to clandestine operation. This includes:
+<ul>
+<li><b>a. Surveillant Investigator</b> – these are those who continue to observe any person or places that is connected to the operation</li>
+<li><b>b. Procurer of funds</b> – these are those who obtain money needed to sustain the operation</li>
+<li><b>c. Safe housekeeper</b> – is the person responsible in maintaining the safe house for training, briefing, debriefing or any other purpose</li>
+<li><b>d. Communication agent</b> – the person responsible for securing the clandestine operation.</li>
+</ul>
+</li>
+</ol>
+
+<h4>CRYPTOGRAPHY</h4>
+<p><b>Cryptography</b> is defined as an art and science that deals with codes and cipher. It helps to protect vital information from being intercepted by the enemy.</p>
+<p><b>Why Cryptography consider as an Art?</b></p>
+<ul>
+<li>✓ Simply because it depends primarily with the undercover agent as to how he will convert plain text into cryptography or unintelligible.</li>
+</ul>
+<p><b>Why Cryptography consider as a Science?</b></p>
+<ul>
+<li>✓ It is a science since it involves systematic process.</li>
+</ul>
+<p><b>Plain text</b> refers to the readable or unreadable message that will be converted to cryptogram.</p>
+<p><b>Cryptogram or unintelligible</b> means unreadable and cryptogram is the result of cryptography.</p>
+<p><b>Codes</b> is a system of words, numbers or symbols that are used to represent a word.</p>
+
+<p><b>Code book</b> is defined as a compilation of words, numbers, symbols, or a combination of either words, numbers, or symbol with their corresponding meaning.</p>
+
+<table border="1">
+<caption><b>Example Code Book</b></caption>
+<tr>
+<th>Example</th>
+<th>Code book</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<td>Words</td>
+<td>TAT</td>
+<td>Attack</td>
+</tr>
+<tr>
+<td>Number</td>
+<td>158</td>
+<td>Retreat</td>
+</tr>
+<tr>
+<td>Symbol</td>
+<td>▲</td>
+<td>Defend</td>
+</tr>
+<tr>
+<td>Words and Numbers</td>
+<td>14AB</td>
+<td>base</td>
+</tr>
+</table>
+
+<br>
+
+<table border="1">
+<caption><b>Using the code system</b></caption>
+<tr>
+<th>Original message (Plain Text)</th>
+<th>Coded Message</th>
+</tr>
+<tr>
+<td>Attack the Base</td>
+<td>TAT the 14AB</td>
+</tr>
+<tr>
+<td>Retreat and defend</td>
+<td>156 & ▲</td>
+</tr>
+</table>
+
+<p><i>✓ Encode code system</i>used when converting plain text into unintelligible.</p>
+<p><i>✓ Decode</i> converting coded message into plain text.</p>
+<p><i>✓ Coded message</i> refers to the product or output of the code system.</p>
+
+<p><b>CIPHER</b> is the system which involves the substitution or transposition of individual letters to make it unreadable. It could either be transposition cipher or substitution cipher.</p>
+
+<p><b>✓ Transposition Cipher</b> – involves the shuffling of individual letters or switching the original position of individual letter. All letters in the original text are present, they are just merely disarranged.</p>
+
+<table border="1">
+<tr>
+<th>Original Text</th>
+<th>Ciphered Text</th>
+</tr>
+<tr>
+<td>Need</td>
+<td>Eden</td>
+</tr>
+<tr>
+<td>From</td>
+<td>Form</td>
+</tr>
+<tr>
+<td>Help</td>
+<td>Leph</td>
+</tr>
+<tr>
+<td>Base</td>
+<td>Sabe</td>
+</tr>
+</table>
+
+<br>
+
+<table border="1">
+<caption>Using the transposition cipher system</caption>
+<tr>
+<th>Original Text (Plain message)</th>
+<th>Ciphered Message</th>
+</tr>
+<tr>
+<td>Need help from base</td>
+<td>Eden leph form sabe</td>
+</tr>
+</table>
+
+<p><b>✓ Substitution cipher system</b> – it involves the process of substituting individual letters or number with another letter or number.</p>
+
+<table border="1">
+<tr>
+<td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td><td>G</td><td>H</td><td>I</td><td>J</td><td>K</td><td>L</td><td>M</td><td>N</td><td>O</td><td>P</td><td>Q</td><td>R</td><td>S</td><td>T</td><td>U</td><td>V</td><td>W</td><td>X</td><td>Y</td><td>Z</td>
+</tr>
+<tr>
+<td>C</td><td>D</td><td>E</td><td>F</td><td>G</td><td>H</td><td>I</td><td>J</td><td>K</td><td>L</td><td>M</td><td>N</td><td>O</td><td>P</td><td>Q</td><td>R</td><td>S</td><td>T</td><td>U</td><td>V</td><td>W</td><td>X</td><td>Y</td><td>Z</td><td>A</td><td>B</td>
+</tr>
+</table>
+
+<p>The first row provides for the original arrangement of the letters in the alphabet while the second row provides the proposed letter to be used as the substitute.</p>
+
+<table border="1">
+<tr>
+<th>Original Text (Plain message)</th>
+<th>Ciphered Message</th>
+</tr>
+<tr>
+<td>Need help from base</td>
+<td>Pggf jgnr htqo dcug</td>
+</tr>
+<tr>
+<td>Attack the base</td>
+<td>Cvvcem vjg dcug</td>
+</tr>
+<tr>
+<td>Retreat and defend</td>
+<td>Tgvgtcvg cpf fghgpf</td>
+</tr>
+</table>
+
+<p><b>Ciphered message</b> refers to the product or output of the cipher system.</p>
+<p><b>Encipher</b> if the cipher system is used of converting plaintext into unintelligible.</p>
+<p><b>Decipher</b> converting ciphered message into plain text.</p>
+<p><b>Intelligence work</b> is defined as the clandestine operation or activity done by the agents to gather relevant facts for future operation.</p>
+
+<h4>CASING OR RECONNAISSANCE</h4>
+<p><b>Casing</b> is the term used in the police organization while <b>Reconnaissance</b> is used in military terms. Casing or reconnaissance is the surveillance of a building place or area to determine its suitability for Intel use or its vulnerability in operations. It aids in the planning of an operation by providing needed information.</p>
+
+<h4>METHOD OF CASING</h4>
+<ul>
+<li><b>✓ Personal Reconnaissance</b> – the most effective method and will produce the most info since you know just what you’re looking for.</li>
+<li><b>✓ Map Reconnaissance</b> – it may not sufficient, but it can produce a certain amount of usable information</li>
+<li><b>✓ Research</b> - much info can be acquired through research</li>
+<li><b>✓ Prior Information</b> – your unit and of the unit will have file report that they may provide you with info</li>
+<li><b>✓ Hearsay</b> – info usually gains by the person operating in the area and performing casing job</li>
+</ul>
+ 
+<h4>INVESTIGATIVE REPORT</h4>
+<p><b>Report</b> is defined as a written or oral account to what someone had observed, heard, outlined, or completed.</p>
+<p>This report may include but is not limited to the following:</p>
+<ul>
+<li>Case under investigation</li>
+<li>About a particular event</li>
+<li>Occurrence</li>
+<li>Person under surveillance</li>
+</ul>
+
+<p><b>Report writing</b> is defined as the narration in writing of the facts regarding pertinent events, activity, and/or social, economic, or political occurrences.</p>
+
+<p><b>Investigative report writing</b> is the reduction of facts in writing in line with the investigation conducted by any law enforcement agencies to serve as a reference that will guide future endeavors to any matters that may have a logical connection to the following:</p>
+<ul>
+<li>a. Case under investigation</li>
+<li>b. Undercover operation</li>
+<li>c. Court proceeding</li>
+<li>d. Any law enforcement activity</li>
+</ul>
+<p>In addition, report writing is done to serve the following purposes:</p>
+<ul>
+<li>a. To create permanent and official record of all relevant information obtained during the investigation.</li>
+<li>b. To provide other investigators with investigative leads and information to help them to understand and advance the investigation</li>
+<li>c. To serve as one basis for the advancement of the case</li>
+</ul>
+<p>In addition, investigation report is an official document containing all relevant information that is significant to the case under investigation.</p>
+
+<h4>CHARACTERISTICS OF AN EFFECTIVE AND EFFICIENT WRITTEN REPORT</h4>
+<p><b>Effective report</b> refers to the capacity of the report to deliver relevant facts about the case while efficient report refers to the capacity of the report deliver accurate, brief, and concise facts of the case under investigation.</p>
+<p>To know more about report writing, take note that it must have the two elements namely:</p>
+<ul>
+<li><b>a. Form</b> – how it should be written</li>
+<li><b>b. Substance</b> – what should be written</li>
+</ul>
+
+<h4>SUBSTANCE IN INVESTIGATIVE REPORT</h4>
+<p>Investigative report must contain the following substance:</p>
+<ul>
+<li><b>a. Factual</b> – this means that report should be based only on facts and does not contain any opinion.</li>
+<ul>
+<li>i. Facts – means any statement derived can be proven.</li>
+<li>ii. Opinion- a statement based only on personal beliefs or personal preferences.</li>
+</ul>
+<li><b>b. Accurate</b> – this means that report should contain the exact details of the case under investigation.</li>
+<li><b>c. Objective</b> – this means that report should be fair and impartial and should include both sides of the account even if they are damaging to the case.</li>
+<li><b>d. Complete</b> – this means that all written report must contain all the necessary detail of the crime. This includes answering all questions such as who, what, when, where, why, and how.</li>
+<li><b>e. Inference</b> – refers to a process of reasoning to come up with a fact based on the available evidence that will support such reasoning.</li>
+<li><b>f. Concise</b> – report should be as short as possible without leaving important information. Those unnecessary words should be left or use few words needed to record facts.</li>
+<li><b>g. Clear</b> – this means that every report made should only contain one and the same meaning and interpretation even if two readers will read the report.</p>
+</ul>
+
+<h4>BASIC TYPES OF INVESTIGATIVE REPORT</h4>
+<p>1. <b>Spot report</b> otherwise known as advance or initial report. This report is based on the conduct of initial investigation.</p>
+<caption><b>SAMPLE FORMAT OF SPOT REPORT</b></caption>
+<table border="1">
+<tr>
+<td>
+Republic of the Philippines<br>
+Department of the Interior and Local Government<br>
+NATIONAL POLICE COMMISSION<br>
+PHILIPPINE NATIONAL POLICE<br><br>
+
+MEMORANDUM<br>
+FOR:<br>
+FROM:<br>
+SUBJECT: SPOT REPORT<br>
+DATE:<br><br>
+
+1. Indicate briefly the date/time, and place of occurrence<br>
+2. Brief facts of the case<br>
+3. Other facts<br>
+4. Requested/recommended actions from headquarters<br>
+5. Progress report will follow.
+</td>
+</tr>
+</table>
+ 
+<p>2. <b>Progress Report</b> otherwise known as follow up investigation. This report is made for every progress taken of the case under investigation.</p>
+<caption><b>SAMPLE FORMAT OF PROGRESS REPORT</b></caption>
+<table border="1">
+<tr>
+<td>
+Republic of the Philippines<br>
+Department of the Interior and Local Government<br>
+NATIONAL POLICE COMMISSION<br>
+PHILIPPINE NATIONAL POLICE<br><br>
+
+MEMORANDUM<br>
+FOR:<br>
+FROM:<br>
+SUBJECT: PROGRESS REPORT<br>
+DATE:<br><br>
+ 
+1. Reference: (previous related Memos)<br>
+2. Indicate briefly the date/time, and place of occurrence<br>
+3. Brief facts of the case<br>
+4. Other facts<br>
+5. Requested/recommended actions from headquarters<br>
+6. Disposition/Action taken<br>
+7. Final report will follow.
+</td>
+</tr>
+</table>
+ 
+<p>3. <b>Final report</b> also known as closing report. This report is done after all efforts have been exhauseted and to include all the circumstances surrounding the facts of the cade.</p>
+<caption><b>SAMPLE FORMAT OF FINAL REPORT</b></caption>
+<table border="1">
+<tr>
+<td>
+Republic of the Philippines<br>
+Department of the Interior and Local Government<br>
+NATIONAL POLICE COMMISSION<br>
+PHILIPPINE NATIONAL POLICE<br><br>
+
+MEMORANDUM<br>
+FOR:<br>
+FROM:<br>
+SUBJECT: SPOT REPORT<br>
+DATE:<br><br>
+
+1. Indicate briefly the date/time, and place of occurrence<br>
+2. Brief facts of the case<br>
+3. Other facts<br>
+4. Requested/recommended actions from headquarters<br>
+5. Progress report will follow.
+</td>
+</tr>
+</table>
+ 
+</body>
+</html>
+    
+ </section>
+ <hr>
+<!-- REFERENCES -->
+<section id="references">
+
+
+<h2>References</h2>
+<ul>
+  <li>Lopez, J. S., &amp; Taynan, T. B., Jr. (2024). <em>Fundamentals of criminal investigation and intelligence</em>. Wiseman's Books Trading, Inc.</li>
+  <li>Sumad-on, D. T. (n.d.). <em>Fundamentals of criminal investigation and intelligence</em>.</li>
+</ul>
+</section>
+  <hr>
+
+<!-- CONTACTS -->
+<section id="c0ntacts">
+
+
+<h2>Contact list</h2>
+<ol>
+<li>Catherine I Glory - <a href="mailto:glorycatherine21@gmail.com">glorycatherine21@gmail.com</a></li>
+<li>Clarence Mansanadez - <a href="mailto:clarencemansanadezmalayan@gmail.com">clarencemansanadezmalayan@gmail.com</a></li>
+<li>Clarenz G. Lastima- <a href="mailto:lastimaclarenz4@gmail.com">lastimaclarenz4@gmail.com</a></li>
+<li>Dixther Zafra - <a href="mailto:dixtherzafra5@gmail.com">dixtherzafra5@gmail.com</a></li>
+<li>Hazel A Nillas - <a href="mailto:hazelnillas64@gmail.com">hazelnillas64@gmail.com</a></li>
+<li>Jurri Gil Quimson - <a href="mailto:jurrigilquimson6@gmail.com">jurrigilquimson6@gmail.com</a></li>
+<li>Lawrence Dave Babayran - <a href="mailto:lawrencedavebabayran@gmail.com">lawrencedavebabayran@gmail.com</a></li>
+<li>Lendy Reblingca - <a href="mailto:lendyreblingca8@gmail.com">lendyreblingca8@gmail.com</a></li>
+<li>Renjie Mopal - <a href="mailto:renjiemopal39@gmail.com">renjiemopal39@gmail.com</a></li>
+<li>Zuhair Canga - <a href="mailto:zuhaircanga69@gmail.com">zuhaircanga69@gmail.com</a></li>
+</ol>
+</section>
+
+ <hr>
+
+<!-- FOOTER -->
+<footer>
+
+<p>© 2026 CDI 1 Criminal Investigation Website</p>
+
+</footer>
+
+</body>
+</html>
